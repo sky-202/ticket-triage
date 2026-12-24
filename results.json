@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "category": "billing",
+    "priority": 4,
+    "checked": true
+  },
+  {
+    "id": 2,
+    "category": "shipping",
+    "priority": 3,
+    "checked": true
+  },
+  {
+    "id": 3,
+    "category": "billing",
+    "priority": 4,
+    "checked": true
+  },
+  {
+    "id": 4,
+    "category": null,
+    "priority": null,
+    "checked": false
+  },
+  {
+    "id": 5,
+    "category": "shipping",
+    "priority": 3,
+    "checked": true
+  }
+]
