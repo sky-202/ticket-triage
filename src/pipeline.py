@@ -1,13 +1,11 @@
 import asyncio
 import logging
 from typing import Literal
-
 from pydantic import BaseModel, Field, ValidationError
-
 from src.model import ask_model
 
-logger = logging.getLogger("triage")
 
+logger = logging.getLogger("triage")
 
 class Triage(BaseModel):
     # Literal pins the category to three values; priority has to sit in 1..5
